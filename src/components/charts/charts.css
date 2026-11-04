@@ -1,0 +1,38 @@
+/* Shared chart styles. The mark green is a darker step of --color-accent so
+   bars keep at least 3:1 contrast against the page in both themes
+   (the accent itself is too light on the light background). */
+
+:root {
+  --chart-mark: oklch(0.58 0.16 145);
+  --chart-mark-hover: oklch(0.5 0.14 145);
+  --chart-track: var(--color-border);
+  --chart-grid: var(--color-border);
+  --chart-axis: var(--color-fg-soft);
+}
+
+:root.dark {
+  --chart-mark: oklch(0.66 0.17 145);
+  --chart-mark-hover: oklch(0.74 0.18 145);
+}
+
+.chart-mark {
+  background: var(--chart-mark);
+  cursor: default;
+}
+
+.chart-mark:hover,
+.chart-mark:focus-visible {
+  background: var(--chart-mark-hover);
+}
+
+.chart-mark:focus-visible {
+  outline: 2px solid var(--color-fg);
+  outline-offset: 2px;
+}
+
+/* Hit area a little larger than the painted bar. */
+.chart-mark::after {
+  content: "";
+  position: absolute;
+  inset: -6px;
+}

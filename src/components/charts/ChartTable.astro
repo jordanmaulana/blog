@@ -1,0 +1,32 @@
+---
+// The data behind a chart, one click away, so no value depends on hovering.
+interface Props {
+  labelHeader: string;
+  valueHeader: string;
+  rows: { label: string; display: string }[];
+}
+
+const { labelHeader, valueHeader, rows } = Astro.props;
+---
+
+<details class="mt-3 text-xs text-fg-soft">
+  <summary class="w-fit cursor-pointer select-none hover:text-fg">Lihat angkanya</summary>
+  <table class="mt-2 border-collapse font-mono tabular-nums">
+    <thead>
+      <tr>
+        <th class="border-b border-border py-1 pr-6 text-left font-normal uppercase tracking-wider">{labelHeader}</th>
+        <th class="border-b border-border py-1 text-left font-normal uppercase tracking-wider">{valueHeader}</th>
+      </tr>
+    </thead>
+    <tbody>
+      {
+        rows.map((row) => (
+          <tr>
+            <td class="border-b border-border py-1 pr-6">{row.label}</td>
+            <td class="border-b border-border py-1 text-fg">{row.display}</td>
+          </tr>
+        ))
+      }
+    </tbody>
+  </table>
+</details>

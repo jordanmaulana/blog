@@ -1,0 +1,94 @@
+---
+// Vertical columns for a short series (one value per period).
+// Caption goes in the default slot so MDX links work inside it.
+import "./charts.css";
+import ChartTable from "./ChartTable.astro";
+
+interface Datum {
+  label: string;
+  value: number;
+  /** Formatted value for the tooltip and table, e.g. "265.700". */
+  display: string;
+  /** Optional label printed on top of the column. Use sparingly. */
+  cap?: string;
+  /** Tooltip description; defaults to the label. */
+  tip?: string;
+}
+
+interface Props {
+  title: string;
+  subtitle?: string;
+  data: Datum[];
+  max: number;
+  ticks: { value: number; label: string }[];
+  labelHeader: string;
+  valueHeader: string;
+}
+
+const { title, subtitle, data, max, ticks, labelHeader, valueHeader } = Astro.props;
+const pct = (v: number) => `${((v / max) * 100).toFixed(2)}%`;
+const ariaLabel = `${title}: ${data.map((d) => `${d.label} ${d.display}`).join("; ")}`;
+---
+
+<figure class="not-prose my-10">
+  <p class="text-base font-semibold tracking-tight">{title}</p>
+  {subtitle && <p class="mt-0.5 text-sm text-fg-soft">{subtitle}</p>}
+
+  <div class="mt-6" role="img" aria-label={ariaLabel}>
+    <div class="relative ml-12 h-56">
+      {
+        ticks.map((t) => (
+          <div
+            class="absolute inset-x-0 border-t"
+            style={`bottom:${pct(t.value)};border-color:${t.value === 0 ? "var(--chart-axis)" : "var(--chart-grid)"}`}
+          >
+            <span class="absolute right-[calc(100%+0.5rem)] -translate-y-1/2 font-mono text-[11px] tabular-nums text-fg-soft">
+              {t.label}
+            </span>
+          </div>
+        ))
+      }
+      <div class="absolute inset-0 grid" style={`grid-template-columns:repeat(${data.length},minmax(0,1fr))`}>
+        {
+          data.map((d) => (
+            <div class="relative h-full">
+              {d.cap && (
+                <span
+                  class="absolute left-1/2 -translate-x-1/2 whitespace-nowrap text-xs font-semibold text-fg-soft"
+                  style={`bottom:calc(${pct(d.value)} + 6px)`}
+                >
+                  {d.cap}
+                </span>
+              )}
+              <span
+                class="chart-mark absolute bottom-0 left-1/2 w-[22px] -translate-x-1/2 rounded-t"
+                style={`height:${pct(d.value)}`}
+                tabindex="0"
+                aria-label={`${d.tip ?? d.label}: ${d.display}`}
+                data-chart-value={d.display}
+                data-chart-label={d.tip ?? d.label}
+              />
+            </div>
+          ))
+        }
+      </div>
+    </div>
+    <div
+      class="ml-12 mt-2 grid text-center font-mono text-[11px] text-fg-soft"
+      style={`grid-template-columns:repeat(${data.length},minmax(0,1fr))`}
+      aria-hidden="true"
+    >
+      {data.map((d) => <span>{d.label}</span>)}
+    </div>
+  </div>
+
+  <figcaption class="mt-4 text-xs leading-relaxed text-fg-soft [&_a]:text-accent [&_a]:underline">
+    <slot />
+  </figcaption>
+  <ChartTable labelHeader={labelHeader} valueHeader={valueHeader} rows={data.map((d) => ({ label: d.tip ?? d.label, display: d.display }))} />
+</figure>
+
+<script>
+  import { initChartTooltips } from "./tooltip";
+  initChartTooltips();
+</script>

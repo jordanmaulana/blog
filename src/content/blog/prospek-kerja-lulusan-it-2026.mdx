@@ -1,0 +1,237 @@
+---
+title: Prospek kerja lulusan IT 2026
+description: Lowongan tech mulai naik lagi, tapi kursi buat junior makin sedikit. Data global dan Indonesia sampai 2030.
+pubDate: 2026-11-04
+draft: true
+funnelsTo: cariinkerja
+tags:
+  - karir
+---
+
+import ColumnChart from "~/components/charts/ColumnChart.astro";
+import BarChart from "~/components/charts/BarChart.astro";
+import WaffleChart from "~/components/charts/WaffleChart.astro";
+
+Pasar kerja IT secara keseluruhan udah mulai pulih. Yang belum pulih itu pintu masuknya. Lowongan buat fresh graduate lagi di titik paling sempit dalam beberapa tahun terakhir, dan dari data yang ada belum keliatan bakal membaik sebelum sekitar 2028.
+
+Profesinya ga lagi menyusut. Kebutuhan skill software, cloud, security, dan AI tetap naik sampai 2030. Yang menyusut itu kursi buat junior yang skill-nya generik.
+
+Ini rangkuman data per 4 November 2026. Tiap angka ada link sumbernya.
+
+## Layoff naik lagi, tapi yang kena bukan fresh graduate
+
+Layoffs.fyi mencatat **134.917 orang kena layoff di 328 perusahaan tech** sepanjang 2026 sampai 21 Oktober. Itu udah lebih banyak dari total 2025 ([ringkasan data layoffs.fyi](https://copilotinterview.com/blog/tech-layoffs-2026-statistics)). Di Amerika, PHK di sektor tech Januari–September naik 54% dibanding tahun lalu, dan AI jadi alasan yang paling sering disebut lima bulan berturut-turut ([Challenger, Gray & Christmas](https://www.challengergray.com/blog/challenger-report-layoffs-fall-hiring-picks-up-ai-leads-for-fifth-straight-month/)).
+
+Gelombang terbesar datang dari perusahaan yang mangkas manajemen buat bayar infrastruktur AI. Amazon motong sekitar 16.000 posisi korporat di Januari ([TechRepublic](https://www.techrepublic.com/article/news-tech-layoffs-2026-companies-cutting-jobs/)), Meta sekitar 10% karyawannya ([NerdWallet](https://www.nerdwallet.com/finance/learn/tech-layoffs)).
+
+<ColumnChart
+  title="Jumlah layoff tech per tahun"
+  subtitle="Pekerja yang kena layoff di perusahaan tech seluruh dunia, versi layoffs.fyi"
+  max={300000}
+  ticks={[
+    { value: 0, label: "0" },
+    { value: 100000, label: "100rb" },
+    { value: 200000, label: "200rb" },
+    { value: 300000, label: "300rb" },
+  ]}
+  labelHeader="Tahun"
+  valueHeader="Layoff"
+  data={[
+    { label: "2022", value: 165000, display: "±165.000", tip: "Layoff 2022" },
+    { label: "2023", value: 265700, display: "265.700", cap: "266rb, puncak", tip: "Layoff 2023" },
+    { label: "2024", value: 152900, display: "152.900", tip: "Layoff 2024" },
+    { label: "2025", value: 122600, display: "122.600", tip: "Layoff 2025" },
+    { label: "2026*", value: 134917, display: "134.917", cap: "135rb sejauh ini", tip: "Layoff 2026, sampai 21 Oktober" },
+  ]}
+>
+  *2026 dihitung sampai 21 Oktober. Tiap tracker ngitungnya beda, [TrueUp](https://www.trueup.io/layoffs) misalnya nyatet 199.132 buat 2026. Bandingin antar tahun di tracker yang sama aja.
+</ColumnChart>
+
+Yang kena layoff ini kebanyakan orang yang udah berpengalaman. Masalah fresh graduate beda: perusahaan berhenti rekrut di level paling bawah.
+
+## Lowongan naik lagi, tapi buat yang senior
+
+Lowongan software di Indeed (Amerika) naik hampir 15% dari Februari 2025 sampai pertengahan 2026, padahal total lowongan turun 7%. Tapi angkanya masih sekitar seperempat di bawah Februari 2020 ([Indeed Hiring Lab](https://hiringlab.indeed.com/2026/07/08/ai-and-job-postings-from-destruction-to-creation/)). Pengangguran pekerja tech di Amerika cuma 3,3% di September 2026, dibanding 4,2% buat semua pekerja ([CompTIA](https://www.comptia.org/en-us/about-us/news/press-releases/latest-employment-data-shows-little-change-in-tech-job-market-comptia-analysis-finds/)).
+
+Kenaikannya dinikmati yang senior. **71% dari kenaikan lowongan software** itu buat posisi senior, dan 37% buat posisi yang judulnya ada AI-nya.
+
+<WaffleChart
+  title="Porsi lowongan software level entry di Amerika, Q1 2026"
+  subtitle="1 kotak = 0,5% lowongan"
+  filled={9}
+  filledLabel="Entry level, 4,5%"
+  restLabel="Butuh pengalaman, 95,5%"
+>
+  Data Indeed, dikutip [Rockstar Developer University](https://rockstardeveloperuniversity.com/entry-level-software-engineer-job-market-statistics/). Ini sumber sekunder, halaman asli Indeed ga bisa dibuka waktu riset.
+</WaffleChart>
+
+Lulusan computer engineering di Amerika pengangguran **7,8%**, tertinggi kedua dari 73 jurusan, padahal di 2022 masih 2,3%. Lulusan computer science 7,0%, sementara rata-rata semua lulusan sekitar 5,6% (data New York Fed 2024, via [Forbes](https://www.forbes.com/sites/michaeltnietzel/2026/02/23/unemployment-and-underemployment-rates-among-recent-college-graduates/)). SignalFire memperkirakan rekrutmen fresh graduate di 12 perusahaan tech terbesar **sekitar 65% di bawah 2019**, padahal total rekrutmen engineer mereka cuma turun 11% ([Northeastern, mengutip SignalFire](https://cssh.northeastern.edu/big-tech-quietly-stopped-hiring-junior-coders-and-the-data-proves-it/)). Big Tech tetap rekrut engineer, cuma hampir berhenti rekrut junior. Catatan: 2019 itu tahun boom rekrutmen kampus, jadi angka 65% agak melebih-lebihkan.
+
+Yang udah dapet kerja tetap aman. Lulusan CS yang kerja di bawah kualifikasinya cuma sekitar 19%, dibanding sekitar 40% buat semua lulusan.
+
+Di Eropa sama polanya. Uni Eropa punya 10,4 juta tenaga ICT di 2025, baru separuh dari target 20 juta di 2030 ([Eurostat](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Towards_Digital_Decade_targets_for_Europe)). Tapi lowongan IT di Jerman turun dari 149.000 di 2023 jadi 79.000 di 2026, dan sepertiga perusahaan Jerman berencana ngurangin staf IT ([Bitkom](https://www.bitkom.org/Presse/Presseinformation/IT-Fachkraeftemangel-in-den-letzten-drei-Jahren-halbiert)). Kekurangannya di tenaga yang udah berpengalaman.
+
+## AI ngurangin rekrutmen junior, bukan mecat yang senior
+
+Bukti paling kuat datang dari data payroll dan CV di Amerika:
+
+- **Stanford Digital Economy Lab** (data payroll ADP, Agustus 2026): jumlah pekerja umur 22–25 di pekerjaan yang paling bisa dikerjain AI sekitar **19% di bawah** yang seharusnya. Pekerja berpengalaman ga kena. Turunnya karena rekrutmen berkurang, bukan karena dipecat. Software developer umur 22–25 turun hampir 20% dari akhir 2022 sampai pertengahan 2025 ([Stanford](https://digitaleconomy.stanford.edu/news/canariesaug26/)).
+- **Harvard** (data CV dan lowongan): mulai awal 2023, jumlah junior di perusahaan yang pakai generative AI turun tajam dibanding yang ga pakai. Yang senior relatif stabil ([paper](https://www.rivista.ai/wp-content/uploads/2025/10/ssrn-5425555.pdf)).
+- **Anthropic** (Maret 2026): ga ada kenaikan pengangguran di pekerjaan yang paling terpapar AI, tapi anak muda yang mau masuk ke pekerjaan itu sekitar 14% lebih jarang dapet kerja. Hasilnya tipis secara statistik ([AI Business](https://aibusiness.com/generative-ai/anthropic-report-says-early-for-ai-to-affect-jobs)).
+- **Yale Budget Lab**: belum ada gangguan besar di pasar kerja. Mereka juga ngingetin ada perusahaan yang nyalahin AI buat PHK yang sebenernya karena hal lain ([Fortune](https://fortune.com/2026/02/02/ai-labor-market-yale-budget-lab-ai-washing/)).
+- **METR** (uji terkontrol 2025): developer berpengalaman yang pakai AI malah 19% lebih lama nyelesaiin task, padahal mereka ngerasa lebih cepet ([METR](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/)).
+
+Rekrutmen junior sebenernya udah mulai turun di 2022, sebelum AI coding rame ([Stanford SIEPR](https://siepr.stanford.edu/publications/policy-brief/what-really-happening-jobs-separating-ai-hype-reality)). Tahun itu suku bunga naik, perusahaan ngoreksi over-hiring zaman pandemi, dan ada perubahan pajak di Amerika (Section 174) yang bikin gaji developer lebih mahal. Bacaan paling masuk akal: dua-duanya bener, berurutan. Ekonomi yang bikin rekrutmen junior jatuh di 2022–23, terus mulai 2024 AI yang bikin ga bangkit lagi. Hampir semua data ini dari Amerika, jadi kalo diterapin ke Indonesia itu masih perkiraan.
+
+Microsoft dan Google bilang 20–30% lebih kode mereka sekarang ditulis AI ([CNBC](https://www.cnbc.com/2025/04/29/satya-nadella-says-as-much-as-30percent-of-microsoft-code-is-written-by-ai.html)). Ga ada standar cara ngukurnya, dan dua perusahaan itu jualan tool AI. Dari survei Stack Overflow, 84% developer pakai atau mau pakai AI, tapi 66% ngeluh jawabannya "hampir bener, tapi belum" ([Stack Overflow](https://survey.stackoverflow.co/2025/ai)).
+
+Ada juga yang balik arah. IBM bilang bakal **rekrut entry level 3 kali lipat** di Amerika tahun 2026, karena kalo sekarang berhenti rekrut junior, nanti kekurangan yang mid-level ([PYMNTS](https://www.pymnts.com/artificial-intelligence-2/2026/ibm-to-triple-entry-level-hiring-as-ai-rewrites-junior-roles/)). Kerjaan yang dulu jadi bahan belajar junior, kayak boilerplate, fix bug kecil, nulis test, dan dokumentasi, sekarang justru yang paling gampang dikerjain AI.
+
+## Role yang naik dan yang turun
+
+Proyeksi pemerintah Amerika (BLS) buat 2024–34: software developer naik **15,8%**, sekitar 267.700 pekerjaan. Computer programmer, yang kerjanya nulis kode sesuai spesifikasi, turun 6% ([BLS](https://www.bls.gov/opub/ted/2026/artificial-intelligence-information-technology-and-employment-2024-34.htm)). Lowongan yang minta pengalaman 5 tahun ke atas juga naik dari 37% jadi 42% ([Indeed Hiring Lab](https://www.hiringlab.org/2025/07/30/experience-requirements-have-tightened-amid-the-tech-hiring-freeze/)).
+
+| Role | Arah | Datanya |
+|---|---|---|
+| AI/ML engineer, forward-deployed engineer | Naik cepet | AI engineer nomor 1 di "Jobs on the Rise" LinkedIn 2026 ([Dice](https://www.dice.com/career-advice/ai-related-jobs-top-linkedins-fastest-growing-roles-list-for-2026)). Kebanyakan minta pengalaman |
+| Cybersecurity | Naik | Security analyst diproyeksi naik sekitar 29% ([BLS via Stacker](https://stacker.com/stories/careers/25-fastest-growing-jobs-pay-over-100k)). 95% tim security ngerasa kurang skill ([ISC2](https://www.isc2.org/Insights/2025/12/ISC2-Publishes-2025-Cybersecurity-Workforce-Study)) |
+| Cloud, platform, infrastruktur | Naik | Belanja infrastructure-as-a-service naik 31% di 2026 ([Gartner](https://www.gartner.com/en/newsroom/press-releases/2026-10-21-gartner-forecasts-worldwide-it-spending-to-grow-15-percent-in-2027-totaling-7-point-35-trillion)) |
+| Data center, semikonduktor | Kekurangan orang | Lebih dari separuh operator data center susah rekrut ([Uptime via Pulse](https://www.pulse.bot/human-resources/news/data-center-poaching-adds-to-staffing-crisis-87e58dd0-920c-4142-899f-6665555eb469)). Tapi per lokasi cuma butuh sedikit orang |
+| Data analyst generik | Campur | Lowongan data & analytics di Amerika turun 10% ([Indeed](https://d341ezm4iqaae0.cloudfront.net/hiringlaborg/2026/02/20105029/HiringLab-Tech_Q4_1.pdf)). Data engineering masih kuat |
+| Front-end doang | Turun | Lowongan front-end turun 25%, full-stack naik 9% ([LeadDev](https://leaddev.com/ai/does-ai-spell-death-front-end-engineering)) |
+| Manual QA | Turun | Termasuk yang paling turun di Indeed ([Business Today](https://www.businesstoday.in/technology/news/story/ai-engineers-in-qa-testers-out-indeed-report-tracks-sharp-shift-in-tech-job-market-489695-2025-08-16)). Test automation naik |
+| Help desk tier 1 | Turun ke campur | Lowongan IT ops & help desk 36% di bawah sebelum pandemi. CompTIA bilang stabil |
+
+Skill AI sekarang jadi syarat standar. 73% lowongan tech di Amerika nyebut minimal 1 skill AI di Mei 2026, naik dari 15% di Januari 2024 ([Metaintro, mengutip Dice](https://www.metaintro.com/blog/ai-skills-73-percent-tech-job-postings-2026)). Lowongan yang minta skill AI gajinya sekitar 28% lebih tinggi, dan separuhnya justru di luar kerjaan IT: keuangan, manufaktur, jasa profesional ([Lightcast](https://lightcast.io/resources/blog/beyond-the-buzz-press-release-2025-07-23)).
+
+Buat junior, yang dicari itu bisa milih dan pakai tool yang tepat, bukan jago machine learning. Ijazah juga masih penting. Waktu perusahaan besar di Amerika ngapus syarat gelar, efeknya kurang dari 1 dari 700 rekrutmen ([Harvard](https://pw.hks.harvard.edu/post/skills-based-hiring-the-long-road-from-pronouncements-to-practice)).
+
+## Software house dan agency
+
+Software house dan IT services stagnan, dan penyebabnya struktural. Gartner memperkirakan belanja IT dunia naik 15% di 2027 jadi US$7,35 triliun, tapi IT services cuma naik 4,9% ([Gartner](https://www.gartner.com/en/newsroom/press-releases/2026-10-21-gartner-forecasts-worldwide-it-spending-to-grow-15-percent-in-2027-totaling-7-point-35-trillion)). Uangnya lari ke chip, server, cloud, dan software, yang ga butuh banyak orang.
+
+<BarChart
+  title="Perkiraan kenaikan belanja di 2027, per segmen"
+  subtitle="Seluruh dunia, Gartner, Oktober 2026"
+  labelHeader="Segmen"
+  valueHeader="Kenaikan 2027"
+  data={[
+    { label: "Sistem data center", value: 55.5, display: "+55,5%" },
+    { label: "Total belanja IT", value: 15, display: "+15%" },
+    { label: "IT services", value: 4.9, display: "+4,9%" },
+  ]}
+>
+  IT services diperkirakan naik 4,4% di 2026 dan 4,9% di 2027, jadi sekitar US$1,63 triliun.
+</BarChart>
+
+Analis perkirakan AI bikin harga jasa IT turun **2–3,5% per tahun sampai 2028** ([Kotak](https://www.aninews.in/news/business/ai-could-drive-3-35-annual-revenue-deflation-in-indian-it-services-through-fy28-kotak20260825140021/), [ICICI Direct](https://www.icicidirect.com/research/equity/finace/indian-it-sector-analysis-2026-valuation-growth-ai-risks-and-top-picks)). Klien minta potongan harga 20–30% dan buka ulang kontrak dalam 2 tahun ([HFS Research](https://www.hfsresearch.com/news/ai-drives-it-contract-renegotiations-within-24-months-as-pricing-models-shift/)).
+
+Dulu agency nagih per jam dan per kepala, jadi tiap fresh graduate yang ditaruh di project itu pemasukan. Sekarang makin banyak yang nagih per hasil atau langganan, jadi tiap orang tambahan itu biaya. Makanya rekrutmen fresher turun, bahkan di perusahaan yang masih tumbuh:
+
+| Perusahaan | Pertumbuhan pendapatan Jul–Sep 2026 | Rencana rekrut fresher FY27 |
+|---|---|---|
+| TCS | +2,8% | Sekitar 25.000, turun dari sekitar 44.000 di FY26 |
+| Infosys | +1,5%, target tahunan dipotong jadi 1–2% | Sekitar 20.000, flat |
+| HCLTech | Target tahunan 2,5–4% | 10.000–11.000 |
+| Wipro | +0,6% | Ga ada target, "completely on demand" |
+
+Sumber: [Staffing Industry Analysts](https://www.staffingindustry.com/editorial/it-staffing-report/tcs-q2-revenue-climbs-2.8-as-ai-business-tops-3b), [Business Standard](https://www.business-standard.com/companies/news/top-5-it-cos-net-hiring-down-for-fy26-uncertainties-to-continue-126042301290_1.html), [Outlook Business](https://www.outlookbusiness.com/corporate/infosys-plans-to-hire-20000-freshers-in-fy27-even-as-quarterly-headcount-dips), [Business Today](https://www.businesstoday.in/technology/story/wipro-hits-pause-on-campus-hiring-as-ai-shift-forces-526096-2026-04-17).
+
+Engineering shop menengah yang paling parah. Endava, yang delivery center-nya di Eropa Timur dan Amerika Latin, pendapatannya turun 8,4% di awal 2026 ([Business Wire](https://www.businesswire.com/news/home/20260520825840/en/Endava-Announces-Third-Quarter-Fiscal-Year-2026-Results)). Di Upwork, jumlah klien aktif turun 4% dan manajemennya bilang kerjaan bernilai kecil hilang ke AI ([PYMNTS](https://pymnts.com/earnings/2026/upwork-navigates-cross-currents-as-ai-reshapes-freelance-demand)). Riset di 61 negara nemu lowongan freelance coding dan writing turun 21% dalam 8 bulan setelah ChatGPT rilis ([Management Science](https://www.diw.de/de/diw_01.c.906828.de/publikationen/externe_referierte_aufsaetze/2025_0010/who_is_ai_replacing__the_impact_of_generative_ai_on_online_freelancing_platforms.html)). Website company profile, aplikasi sederhana, MVP.. itu kerjaan tempat agency dulu ngelatih junior, dan itu juga yang pertama diambil AI.
+
+Sebagian kerjaannya pindah ke in-house. India sekarang punya 2.117 global capability center, kantor engineering milik perusahaan multinasional sendiri, dengan 2,36 juta karyawan ([Zinnov-Nasscom](https://zinnov.com/centers-of-excellence/zinnov-nasscom-india-gcc-landscape-2026-report/)). Analis perkirakan pemulihan baru di 2028–29, dan jumlah karyawan bakal naik lebih lambat dari pendapatan.
+
+Belum ada survei yang ngukur langsung kondisi software house di Indonesia. Perusahaan-perusahaan di atas itu pembanding terdekat yang ada.
+
+## Indonesia
+
+Indonesia kehilangan mesin rekrutmen startup yang dulu nyerap banyak lulusan IT di 2019–22. Pendanaan startup tinggal sekitar **US$356 juta di 2025**, kurang lebih 95% di bawah puncak 2021 ([Jakarta Globe](https://jakartaglobe.id/business/indonesia-startup-funding-falls-to-3557m-in-2025-amid-global-tightening)). Pendanaan startup Asia Tenggara secara total malah naik 18% di tahun yang sama ([VietnamPlus, mengutip DealStreetAsia](https://en.vietnamplus.vn/asean-faces-startup-funding-drought-risks-post338839.vnp)), jadi ini spesifik Indonesia. Kasus fraud eFishery, yang pendapatannya digelembungin hampir 5 kali lipat, bikin investor makin hati-hati ([DealStreetAsia](https://dealstreetasia.com/?p=428940)).
+
+<BarChart
+  title="Pendanaan startup Indonesia"
+  subtitle="Total pendanaan venture, dalam dolar AS"
+  labelHeader="Tahun"
+  valueHeader="Pendanaan"
+  data={[
+    { label: "2021", note: "Puncak", value: 6900, display: "US$6,9 miliar", tip: "2021, puncak (DiscoveryShift)" },
+    { label: "2024", value: 437.8, display: "US$438 juta", tip: "2024, turun 66% (DealStreetAsia)" },
+    { label: "2025", note: "91 deal", value: 355.7, display: "US$356 juta", tip: "2025, 91 deal (DiscoveryShift)" },
+  ]}
+>
+  2021 dan 2025 dari DiscoveryShift via Jakarta Globe, 2024 dari [DealStreetAsia](https://media.dealstreetasia.com/stories/mapping-sea-indonesias-2024-journey-charticle-426704). Tiap tracker beda, DealStreetAsia nyatet US$297 juta buat Januari–November 2025.
+</BarChart>
+
+Platform yang masih bertahan juga ngecilin tim tech. Bukalapak dari 1.018 jadi 424 karyawan setelah tutup marketplace barang fisik ([Suara](https://www.suara.com/bisnis/2026/05/07/144614/fokus-jualan-pulsa-hingga-token-listrik-bukalapak-phk-594-karyawan)). Tokopedia kehilangan sekitar 420 orang di pertengahan 2025 dan sekitar 200 lagi di Juli 2026 ([Jakarta Post](https://www.thejakartapost.com/business/2026/07/07/some-200-tokopedia-staff-leave-tiktok-amid-restructuring)). Pertengahan 2026, Shopee motong sekitar 8% developer-nya ([DealStreetAsia](https://www.dealstreetasia.com/?p=487640)) dan Lazada sekitar 5% karyawan ([HCAMag](https://www.hcamag.com/asia/specialisation/change-management/lazada-lays-off-5-of-employees-in-southeast-asia/580102)).
+
+### Pengangguran sarjana naik, padahal angka nasional turun
+
+| Periode | Pengangguran lulusan D4–S3 | Jumlah | Angka nasional |
+|---|---|---|---|
+| Feb 2024 | 5,25% | – | – |
+| Feb 2025 | 6,23% | 1.010.652 | 4,76% |
+| Agu 2025 | 5,39% | – | 4,85% |
+| Feb 2026 | 6,13% | 1.033.737 | 4,68% |
+
+Data BPS Sakernas via [detikEdu](https://www.detik.com/edu/detikpedia/d-7902527/List-graduates-with-the), [Kompas](https://money.kompas.com/read/2026/05/05/161421726/bps-tingkat-pengangguran-masih-didominasi-lulusan-sma-dan-smk), dan [Bisnis.com](https://ekonomi.bisnis.com/read/20260505/12/1971417/bps-tingkat-pengangguran-terbuka-tpt-468-pada-februari-2026). Angka Februari biasanya lebih tinggi dari Agustus, jadi bandinginnya Februari ke Februari.
+
+Lulusan IT lebih baik dari rata-rata, tapi ga bagus-bagus amat. Lulusan ilmu komputer dan informatika itu sekitar 4,6% dari sarjana yang nganggur, dibanding 10,3% buat manajemen ([CNA Indonesia](https://www.cna.id/indonesia/lulusan-manajemen-pengangguran-sarjana-indonesia-49646)). Itu porsi dari total pengangguran, bukan tingkat pengangguran lulusan IT. Angka resmi khusus IT ga ada. Pasokannya terus nambah: Teknik Informatika meluluskan **35.734 orang di 2025**, terbanyak dari semua prodi ([GoodStats](https://data.goodstats.id/statistic/10-prodi-dengan-jumlah-lulusan-terbanyak-2025-J98Or)). Dan 10,81% sarjana yang udah kerja gajinya di bawah UMK ([LPEM FEB UI](https://www.detik.com/edu/perguruan-tinggi/d-8290456/lpem-feb-ui-lebih-dari-4-juta-lulusan-s1-dapat-upah-di-bawah-umk)).
+
+### "Butuh 9 juta talenta digital"
+
+Pemerintah bilang Indonesia butuh sekitar 9 juta talenta digital di 2030. Tapi angka Komdigi sendiri berubah-ubah: defisit 2,7 juta di Juli 2025 ([Bisnis.com](https://teknologi.bisnis.com/read/20250722/101/1895364/ri-masih-defisit-27-juta-talenta-digital-komdigi-dorong-ai-talent-factory)), jadi 6 juta di Agustus 2026 ([Bisnis.com](https://teknologi.bisnis.com/read/20260810/84/1995059/komdigi-gaet-sektor-swasta-tutup-defisit-6-juta-talenta-digital-pada-2030)). Angka ini ngitung semua level skill digital, bukan jumlah lowongan programmer yang nunggu diisi.
+
+Kesenjangannya di skill dan pengalaman. Di studi Pearson/AWS, **53% perusahaan bilang susah nyari lulusan yang siap AI**, sementara 78% pimpinan kampus ngerasa lulusannya udah sesuai kebutuhan. Cuma 14% lulusan yang ngerasa jago pakai AI di kerjaan ([Tirto](https://tirto.id/53-of-employers-cant-find-ai-ready-grads-new-study-maps-six-ways-forward-for-indonesia-hzsq)). Survei ke 477 bisnis di 12 kota nemu kebutuhan IT paling banyak di level menengah (33%), bukan fresh graduate (17%) ([Untidar](https://journal.untidar.ac.id/index.php/semnasfe/article/download/1324/467/5612)).
+
+### Yang rekrut sekarang
+
+| Jalur | Datanya | Artinya buat fresh graduate |
+|---|---|---|
+| Bank dan BUMN | BCA butuh 4.000–5.000 talenta digital sampai 2026 ([Kontan](https://keuangan.kontan.co.id/news/upaya-perbankan-penuhi-kebutuhan-talenta-digital-di-tengah-tingginya-persaingan)). BFLP Specialist BRI 2026 ada jalur IT ([IDX Channel](https://www.idxchannel.com/banking/jangan-terlewat-bri-buka-rekrutmen-bflp-specialist-2026-siapkan-talenta-muda-profesional-masa-depan/all)) | Jalur masuk terstruktur paling besar. Selektif, bukanya per periode |
+| Unit digital pemerintah | Ditjen Pajak ambil alih Coretax dengan tim IT 24 orang ([CNBC Indonesia](https://www.cnbcindonesia.com/news/20251126154345-4-688721/bos-pajak-siapkan-24-ahli-it-kelola-coretax)). Komdigi nerima 302 peserta magang fokus AI dan keamanan siber ([Investortrust](https://investortrust.id/national/94585/meutya-hafid-siapkan-302-peserta-magang-komdigi-fokus-kuasai-ai-dan-keamanan-siber)) | Naik, tapi jumlahnya puluhan sampai ratusan orang |
+| Cloud dan data center | Microsoft investasi US$1,7 miliar buat region Indonesia Central ([Katadata](https://katadata.co.id/amp/digital/teknologi/68354fc1123a6/microsoft-resmikan-kluster-data-center-pertama-di-indonesia-investasi-rp-28-t/)). Data center AI US$5 miliar di Batam diperkirakan buka 700–800 lowongan profesional ([Blackridge](https://www.blackridgeresearch.com/news-releases/rangeidc-backs-usd-5-billion-ai-data-center-in-batam-indonesia)) | Modalnya gede, orangnya sedikit. 1 data center biasanya cuma butuh 30–50 staf tetap |
+| E-commerce dan startup | Shopee, Lazada, Tokopedia, Bukalapak semua ngurangin orang di 2025–26 | Lagi ngurangin engineer |
+| Remote buat perusahaan luar | Developer remote dari Indonesia rata-rata US$48.000–50.000 per tahun ([Plane](https://plane.com/salaries/software-developer/indonesia)) | Gajinya gede, tapi itu angka buat yang udah berpengalaman dan lancar bahasa Inggris |
+
+### Gaji fresh graduate
+
+Programmer fresh graduate di Jakarta biasanya dapet **Rp6–10 juta per bulan**, sekitar US$330–550 di kurs Rp18.150 ([Dealls](https://dealls.com/pengembangan-karir/gaji-programmer), [kurs Bisnis.com](https://market.bisnis.com/read/20261028/93/2016270/nilai-tukar-rupiah-terhadap-dolar-as-hari-ini-rabu-28-oktober-2026)). UMP Jakarta 2026 Rp5.729.876 ([Bisnis.com](https://ekonomi.bisnis.com/read/20251224/12/1939424/sah-ump-dki-jakarta-2026-naik-617-tembus-rp572-juta)). Median gaji fresh graduate IT di Jakarta versi Jobstreet tahun 2022 sekitar Rp8 juta ([Kompas TV](https://www.kompas.tv/article/294047/ini-5-pekerjaan-untuk-fresh-graduate-dengan-gaji-tertinggi-versi-jobstreet)), jadi gaji entry level hampir ga naik 4 tahun. Pengalaman yang bikin beda: senior software engineer sekitar Rp35 juta per bulan di 2023 ([Michael Page via Databoks](https://databoks.katadata.co.id/en/employment/statistics/cd9265fd82fc956/highly-sought-after-by-startups-it-professionals-salaries-in-indonesia)).
+
+Negara tetangga polanya mirip. Industri IT-BPM Filipina motong target 2028 dari 2,5 juta pekerja jadi 2 juta pekerja "AI-enabled" ([Tribune](https://tribune.net.ph/2026/07/14/it-bpm-eyes-50b-with-ai-enabled-workforce)). Di Vietnam, 76,8% perusahaan minta skill AI ([VietnamNet](https://vietnamnet.vn/en/choosing-it-in-2026-opportunity-or-risk-2501733.html)).
+
+## 2026 sampai 2030
+
+Proyeksi jangka panjang buat kerjaan tech masih positif. WEF memperkirakan 170 juta pekerjaan baru dan 92 juta hilang sampai 2030, dengan software developer, AI specialist, dan big data specialist di antara yang paling cepet tumbuh ([WEF](https://weforum.org/stories/2025/01/future-of-jobs-report-2025-the-fastest-growing-and-declining-jobs/)). Tapi ga ada satupun yang proyeksi buat level entry, dan kekurangannya numpuk di level berpengalaman.
+
+**Akhir 2026–2027.** Entry level tetap sempit. Rekrutmen fresh graduate di Big Tech tetap rendah, target fresher di perusahaan IT services tetap kecil, harga jasa IT terus turun, pendanaan startup Indonesia belum pulih. Bank, pemerintah, dan perusahaan non-tech nyerap lulusan lebih banyak dari perusahaan tech.
+
+**2028–2030.** Pelan-pelan membaik, dengan bentuk kerjaan yang beda. Pendapatan IT services balik ke sekitar 6% dengan tambahan karyawan yang lebih kecil. Makin banyak perusahaan bikin ulang jalur junior yang disesuaikan sama AI, kayak IBM. Rekrutmen fresher massal kayak 2021–22 ga balik lagi.
+
+Perusahaan yang paling banyak motong rekrutmen junior di 2023–26 juga lagi nyiapin kekurangan tenaga mid-level sekitar 2029–31, waktu junior yang ga pernah direkrut itu harusnya udah jadi mid-level. Ini kesimpulan dari pola datanya, belum ada yang ngitung angkanya. Risiko sebaliknya: Yale Budget Lab bilang ujian sebenernya dampak AI ke pasar kerja itu waktu resesi, saat perusahaan paling terdorong buat otomasi besar-besaran.
+
+## Kalo masih kuliah
+
+Magang itu jalur masuk yang buktinya paling kuat. Di Amerika, sekitar separuh anak magang diangkat jadi karyawan, dan yang magang tatap muka jauh lebih sering dapet tawaran dibanding yang hybrid, 72% lawan 56% ([NACE](https://naceweb.org/talent-acquisition/internships/intern-offer-and-conversion-rates-fall-acceptances-rise)). Di Indonesia ada Magang Berdampak, program bank kayak BFLP BRI dan rekrutmen IT BCA, sama magang kementerian kayak jalur AI dan keamanan siber Komdigi. Project yang ada user beneran, data beneran, dan bug beneran lebih berguna dari clone tutorial.
+
+Selesaiin kuliahnya. Ijazah masih dihitung.
+
+## Kalo baru lulus dan belum dapet kerja
+
+Lamar ke tempat yang sekarang lagi rekrut: bank, BUMN, telco, unit digital pemerintah, dan industri non-tech. Prosesnya lambat dan gajinya standar, tapi mereka ga tergantung pendanaan investor.
+
+Pilih satu bidang yang lagi naik: cloud dan platform, security, data engineering, atau integrasi AI (bikin fitur di atas model AI, ngetes hasilnya, nyambungin AI agent ke sistem yang udah ada). Tambah satu sertifikasi level associate kayak AWS, Azure, Security+, atau CKA biar lolos screening. 71% perusahaan ngitung sertifikasi waktu rekrut ([Linux Foundation](https://www.linuxfoundation.org/press/linux-foundation-report-finds-organizations-embrace-upskilling-and-open-source-to-meet-ai-driven-job-demands)). Posisiin diri sebagai full-stack, test automation, atau systems engineer, bukan front-end doang, manual tester, atau help desk tier 1.
+
+Pengalaman 2 tahun pertama sekarang lebih mahal nilainya dibanding 2021. Nunggu setahun buat tawaran yang sempurna ruginya lebih gede dari dulu.
+
+## Kalo udah pake AI tiap hari
+
+Perusahaan udah nganggep kamu bisa pakai AI. Tapi cuma 14% lulusan di studi Pearson/AWS yang ngerasa jago, jadi yang beneran bisa masih keliatan beda. Skill yang langka itu ngecek hasilnya: nulis test, baca kode orang, debug kode yang dibikin AI, dan bisa jelasin salahnya di mana. Pengetahuan dari ngurus sistem beneran, nanganin insiden, dan ngobrol sama user itu yang ngelindungin karir. Pilih kerjaan pertama dari seberapa banyak hal itu yang bisa kamu dapet.
+
+## Kalo pengen langsung remote atau freelance
+
+Freelance coding level bawah, kayak website sederhana, script, atau fix rutin, itu yang paling banyak diambil AI. Dan itu tempat pemula harus mulai. Angka US$48.000–50.000 buat developer remote itu punya orang yang udah berpengalaman. Urutan yang lebih masuk akal: kerja lokal dulu, terus punya spesialisasi dan bahasa Inggris yang kuat, baru remote setelah punya track record.
+
+Penghasilan dari luar negeri kena pajak di Indonesia, dengan kredit pajak luar negeri lewat PPh Pasal 24 ([Okezone](https://economy.okezone.com/read/2026/10/18/320/3248629/segini-kisaran-gaji-kerja-remote-luar-negeri?page=all)). Kerjaan remote yang minta bayaran atau data rekening sebelum ada kontrak itu SCAM.
+
+## Catatan soal data
+
+Beberapa halaman sumber utama (Indeed Hiring Lab, New York Fed, Gartner, BPS, dan beberapa media Indonesia) ga bisa dibuka langsung waktu riset, jadi sebagian angka diambil dari ringkasan sekunder dan link-nya ke media yang ngutip. Angka layoff dan pendanaan beda-beda tiap tracker. Hampir semua riset soal AI dan pekerjaan datanya dari Amerika. Data BPS Agustus 2026 keluar sekitar 5 November 2026.

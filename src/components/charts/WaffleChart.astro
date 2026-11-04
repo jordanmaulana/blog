@@ -1,0 +1,50 @@
+---
+// A grid of squares showing one share of a whole, e.g. 9 of 200 squares.
+import "./charts.css";
+
+interface Props {
+  title: string;
+  subtitle?: string;
+  /** Total squares (default 200, drawn 20 per row). */
+  total?: number;
+  filled: number;
+  filledLabel: string;
+  restLabel: string;
+}
+
+const { title, subtitle, total = 200, filled, filledLabel, restLabel } = Astro.props;
+const cells = Array.from({ length: total }, (_, i) => i < filled);
+---
+
+<figure class="not-prose my-10">
+  <p class="text-base font-semibold tracking-tight">{title}</p>
+  {subtitle && <p class="mt-0.5 text-sm text-fg-soft">{subtitle}</p>}
+
+  <div
+    class="mt-4 grid max-w-md grid-cols-[repeat(20,minmax(0,1fr))] gap-[3px]"
+    role="img"
+    aria-label={`${title}: ${filled} dari ${total} kotak. ${filledLabel}.`}
+  >
+    {
+      cells.map((on) => (
+        <i
+          class="block aspect-square max-w-full rounded-[2px]"
+          style={`background:${on ? "var(--chart-mark)" : "var(--chart-track)"}`}
+        />
+      ))
+    }
+  </div>
+
+  <div class="mt-3 flex flex-wrap gap-x-5 gap-y-1 text-xs text-fg-soft" aria-hidden="true">
+    <span class="inline-flex items-center gap-1.5">
+      <b class="inline-block size-2.5 rounded-[2px]" style="background:var(--chart-mark)" />{filledLabel}
+    </span>
+    <span class="inline-flex items-center gap-1.5">
+      <b class="inline-block size-2.5 rounded-[2px]" style="background:var(--chart-track)" />{restLabel}
+    </span>
+  </div>
+
+  <figcaption class="mt-4 text-xs leading-relaxed text-fg-soft [&_a]:text-accent [&_a]:underline">
+    <slot />
+  </figcaption>
+</figure>

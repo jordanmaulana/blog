@@ -1,0 +1,67 @@
+---
+// Horizontal bars for comparing a few categories. Every bar carries its
+// value at the tip, so it reads without hovering.
+import "./charts.css";
+import ChartTable from "./ChartTable.astro";
+
+interface Datum {
+  label: string;
+  /** Small second line under the label. */
+  note?: string;
+  value: number;
+  display: string;
+  tip?: string;
+}
+
+interface Props {
+  title: string;
+  subtitle?: string;
+  data: Datum[];
+  labelHeader: string;
+  valueHeader: string;
+}
+
+const { title, subtitle, data, labelHeader, valueHeader } = Astro.props;
+// The largest bar fills 80% of the track, leaving room for its value label.
+const max = Math.max(...data.map((d) => d.value));
+const width = (v: number) => `${((v / max) * 80).toFixed(2)}%`;
+---
+
+<figure class="not-prose my-10">
+  <p class="text-base font-semibold tracking-tight">{title}</p>
+  {subtitle && <p class="mt-0.5 text-sm text-fg-soft">{subtitle}</p>}
+
+  <div class="mt-5 grid gap-3">
+    {
+      data.map((d) => (
+        <div class="grid items-center gap-1 sm:grid-cols-[10rem_minmax(0,1fr)] sm:gap-3">
+          <p class="text-sm font-semibold leading-tight">
+            {d.label}
+            {d.note && <span class="block text-xs font-normal text-fg-soft">{d.note}</span>}
+          </p>
+          <div class="flex min-h-7 min-w-0 items-center gap-2 border-l" style="border-color:var(--chart-axis)">
+            <span
+              class="chart-mark relative h-5 min-w-[3px] rounded-r"
+              style={`width:${width(d.value)}`}
+              tabindex="0"
+              aria-label={`${d.tip ?? d.label}: ${d.display}`}
+              data-chart-value={d.display}
+              data-chart-label={d.tip ?? d.label}
+            />
+            <span class="whitespace-nowrap text-sm font-semibold tabular-nums text-fg-soft">{d.display}</span>
+          </div>
+        </div>
+      ))
+    }
+  </div>
+
+  <figcaption class="mt-4 text-xs leading-relaxed text-fg-soft [&_a]:text-accent [&_a]:underline">
+    <slot />
+  </figcaption>
+  <ChartTable labelHeader={labelHeader} valueHeader={valueHeader} rows={data.map((d) => ({ label: d.tip ?? d.label, display: d.display }))} />
+</figure>
+
+<script>
+  import { initChartTooltips } from "./tooltip";
+  initChartTooltips();
+</script>
