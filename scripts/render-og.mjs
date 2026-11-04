@@ -1,19 +1,22 @@
-// Screenshots the homepage OG card (src/pages/og/home.astro) to a PNG.
+// Screenshots a card page (src/pages/og/<name>.astro) to a PNG.
 //
 //   pnpm dev                        # in another terminal
-//   pnpm og
+//   pnpm og                         # home   → public/og/home.png   (1200x630)
+//   pnpm og banner                  # banner → public/og/banner.png (1344x256)
 //
-// Output: public/og/home.png (1200x630). Commit it — the site serves it as-is.
+// Commit the output — the site serves it as-is.
 import { mkdir } from "node:fs/promises";
 import path from "node:path";
 import { chromium } from "playwright";
 
+const name = process.argv[2] ?? "home";
 const baseUrl = process.env.OG_BASE_URL ?? "http://localhost:4321";
-const url = `${baseUrl}/og/home`;
-const file = path.resolve("public/og/home.png");
+const url = `${baseUrl}/og/${name}`;
+const file = path.resolve(`public/og/${name}.png`);
 
 const browser = await chromium.launch();
-const page = await browser.newPage({ viewport: { width: 1200, height: 630 } });
+// Big enough for every card; the screenshot crops to [data-og] anyway.
+const page = await browser.newPage({ viewport: { width: 1400, height: 700 } });
 
 let response;
 try {

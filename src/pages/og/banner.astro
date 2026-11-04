@@ -1,0 +1,75 @@
+---
+import "~/styles/global.css";
+import { Image } from "astro:assets";
+import meImage from "~/assets/me.jpg";
+import SocialIcon from "~/components/SocialIcon.astro";
+import { profile } from "~/data/about";
+import { socialsWithFollowers, totalFollowers } from "~/data/socials";
+import { useTranslations } from "~/i18n/utils";
+import { formatCount } from "~/utils/format";
+
+// Internal tooling page: a 1344x256 profile-cover banner, screenshotted by
+// `pnpm og banner` into public/og/banner.png. Content sits as one centered
+// group so a platform's crop doesn't eat the edges. Not part of the public
+// site — no BaseLayout, no /id mirror, noindex.
+const t = useTranslations("en");
+const followerLine = t("hero.followers")
+  .replace("{count}", formatCount(totalFollowers))
+  .replace("{n}", String(socialsWithFollowers.length));
+---
+
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>OG — banner</title>
+  </head>
+  <body class="bg-bg">
+    <div
+      data-og
+      class="flex h-[256px] w-[1344px] items-center justify-center gap-12 overflow-hidden bg-bg"
+    >
+      <!-- me.jpg is a wide shot; zoom toward the face so it reads at 160px. -->
+      <div
+        class="size-[160px] shrink-0 overflow-hidden rounded-(--radius-card) border border-border"
+      >
+        <Image
+          src={meImage}
+          alt=""
+          width={640}
+          loading="eager"
+          class="size-full origin-[52%_68%] scale-[1.8] object-cover"
+        />
+      </div>
+
+      <div class="flex flex-col">
+        <span class="mb-4 h-[3px] w-[120px] bg-accent"></span>
+        <h1 class="text-[56px] font-semibold leading-none tracking-tight text-fg">
+          {profile.name}
+        </h1>
+        <p class="mt-3 text-[24px] text-fg-soft">{profile.role}</p>
+        <p class="mt-2 font-mono text-[18px] text-accent">jordanmaulana.space</p>
+      </div>
+
+      <span class="h-[150px] w-px bg-border"></span>
+
+      <div class="flex flex-col gap-5">
+        <p class="font-mono text-[18px] text-fg-soft">{followerLine}</p>
+        <ul class="flex items-center gap-6">
+          {
+            socialsWithFollowers.map((s) => (
+              <li class="flex items-center gap-2 text-fg">
+                <SocialIcon label={s.label} class="size-7" />
+                <span class="font-mono text-[20px]">
+                  {formatCount(s.followers!)}
+                </span>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </div>
+  </body>
+</html>
