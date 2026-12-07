@@ -11,31 +11,31 @@ export const socials: Social[] = [
     label: "LinkedIn",
     handle: "jordan-maulana",
     url: "https://www.linkedin.com/in/jordan-maulana/",
-    followers: 1743,
+    followers: 1782,
   },
   {
     label: "Instagram",
     handle: "@jordan.maulana",
     url: "https://www.instagram.com/jordan.maulana",
-    followers: 2009,
+    followers: 2149,
   },
   {
     label: "TikTok",
     handle: "@jordanmaulana_",
     url: "https://www.tiktok.com/@jordanmaulana_",
-    followers: 1410,
+    followers: 1688,
   },
   {
     label: "Threads",
     handle: "@jordan.maulana",
     url: "https://www.threads.com/@jordan.maulana",
-    followers: 863,
+    followers: 896,
   },
   {
     label: "YouTube",
     handle: "@jordan.maulana",
     url: "https://www.youtube.com/@jordan.maulana",
-    followers: 224,
+    followers: 230,
   },
 ];
 
