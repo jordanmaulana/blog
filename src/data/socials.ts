@@ -23,7 +23,7 @@ export const socials: Social[] = [
     label: "TikTok",
     handle: "@jordanmaulana_",
     url: "https://www.tiktok.com/@jordanmaulana_",
-    followers: 1780,
+    followers: 1782,
   },
   {
     label: "Threads",
