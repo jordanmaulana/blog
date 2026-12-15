@@ -11,7 +11,7 @@ export const socials: Social[] = [
     label: "LinkedIn",
     handle: "jordan-maulana",
     url: "https://www.linkedin.com/in/jordan-maulana/",
-    followers: 1796,
+    followers: 1801,
   },
   {
     label: "Instagram",
@@ -23,13 +23,13 @@ export const socials: Social[] = [
     label: "TikTok",
     handle: "@jordanmaulana_",
     url: "https://www.tiktok.com/@jordanmaulana_",
-    followers: 1785,
+    followers: 1839,
   },
   {
     label: "Threads",
     handle: "@jordan.maulana",
     url: "https://www.threads.com/@jordan.maulana",
-    followers: 914,
+    followers: 920,
   },
   {
     label: "YouTube",
