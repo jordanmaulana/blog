@@ -17,19 +17,19 @@ export const socials: Social[] = [
     label: "Instagram",
     handle: "@jordan.maulana",
     url: "https://www.instagram.com/jordan.maulana",
-    followers: 2204,
+    followers: 2205,
   },
   {
     label: "TikTok",
     handle: "@jordanmaulana_",
     url: "https://www.tiktok.com/@jordanmaulana_",
-    followers: 1886,
+    followers: 1888,
   },
   {
     label: "Threads",
     handle: "@jordan.maulana",
     url: "https://www.threads.com/@jordan.maulana",
-    followers: 926,
+    followers: 928,
   },
   {
     label: "YouTube",
